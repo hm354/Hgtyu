@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>hgtyu</title>
+</head>
+<body>
+
+<h1>hgtyu</h1>
+
+<h2>Hakkında</h2>
+
+<p>FredeHaber'e hoş geldiniz!</p>
+
+<button onclick="mesaj()">Bana Tıkla</button>
+
+<script>
+function mesaj() {
+    alert("Merhaba Hamza! Bu hgtyu sitesidir.");
+}
+</script>
+
+</body>
+</html>
